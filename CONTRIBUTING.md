@@ -1,0 +1,34 @@
+# Contributing to RDB.BD
+
+Thank you for your interest in RDB.BD free tools. Everyone is welcome to download, use and improve them. Contributions from the community help these tools serve more people, and we are grateful for every honest effort.
+
+## How to propose an update
+
+1. **Fork** the repository you want to improve.
+2. Make your changes in your fork, on a clearly named branch.
+3. Test your changes and make sure nothing is broken.
+4. Open a **Pull Request** to the original RDB.BD repository, explaining what you changed and why.
+5. RDB.BD maintainers will review your Pull Request. They may ask questions or request small adjustments before merging.
+
+Please keep each Pull Request focused on one improvement, so it is easy to review.
+
+## Credit is mandatory
+
+RDB.BD tools are free and open source under the **Apache License 2.0**, unless a repository states otherwise. Under Apache-2.0 you must keep all copyright and attribution notices and the NOTICE file, so **credit to RDB.BD must always be kept** — in the code, in documentation and in any redistributed copy. If you modify a tool, you must state that you changed it. You may not use the RDB.BD name or logo to imply that RDB.BD endorses your version.
+
+By contributing, you agree that your contribution is provided under the same Apache License 2.0.
+
+## Ground rules
+
+- Be respectful and constructive with everyone, in issues, Pull Requests and discussions.
+- No spam, advertising or self-promotion.
+- No malicious code, backdoors, trackers or anything that harms users or their data.
+- Do not submit copyrighted material that you do not own or do not have the right to share under Apache-2.0.
+- Do not remove or alter credit, copyright, license or NOTICE information.
+- Follow our [Code of Conduct](CODE_OF_CONDUCT.md). Report security flaws privately as described in [SECURITY.md](SECURITY.md), never in a public issue.
+
+## Questions
+
+If you are unsure about anything, open an issue in the relevant repository or write to info@rdbfoundation.com. We would rather answer a question than see a good contribution go to waste.
+
+Thank you for standing with RDB.BD.
