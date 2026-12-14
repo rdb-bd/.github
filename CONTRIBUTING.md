@@ -32,3 +32,12 @@ By contributing, you agree that your contribution is provided under the same Apa
 If you are unsure about anything, open an issue in the relevant repository or write to info@rdbfoundation.com. We would rather answer a question than see a good contribution go to waste.
 
 Thank you for standing with RDB.BD.
+## Every project carries the donation page
+
+Every RDB.BD project must include our donation page, so everyone can donate, our non-profit work moves faster, and everyone learns about our activities. This is a firm rule for maintainers and contributors alike:
+
+- Every project README carries a prominent **Donation** button at the top, linking to https://rdb-bd.github.io/donate/ , a Support/Donate section with the direct number, and a short "About RDB.BD" section presenting our initiatives.
+- Every project repository gets a `.github/FUNDING.yml` file containing `custom: ["https://rdb-bd.github.io/donate/"]`, with Sponsorships enabled in its settings. GitHub's built-in funding button is always labelled "Sponsor" and cannot be renamed, so the visible named button in every README is the custom **Donation** badge. Keep both.
+- Contributors must not remove the Donation button, the donation section or the About RDB.BD section from any project. Pull Requests that remove them will not be merged.
+
+New projects start from [PROJECT-README-TEMPLATE.md](PROJECT-README-TEMPLATE.md), which already contains all of the above.
